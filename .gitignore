@@ -1,0 +1,11 @@
+*.exe
+*.o
+*.obj
+*.out
+.vs/
+Debug/
+Release/
+*.user
+*.suo
+.DS_Store
+Thumbs.db
